@@ -1,0 +1,8 @@
+2026-12-09 17:24:50  start g_gate_vicreg200_p10: backbone vicreg200, ratio p10, seed 777, methods ['knn', 'lp', 'ls', 'gcn', 'tritrain', 'gmm', 'skmeans']
+2026-12-09 17:24:54    vicreg200 p10 det knn top1 0.8495 F1 0.8448 (0.4 s)
+2026-12-09 17:25:04    vicreg200 p10 det lp top1 0.8683 F1 0.8645 (10.2 s)
+2026-12-09 17:25:11    vicreg200 p10 det ls top1 0.8549 F1 0.8525 (6.2 s)
+2026-12-09 17:25:16    vicreg200 p10 det gmm top1 0.7177 F1 0.7155 (4.8 s)
+2026-12-09 17:25:17    vicreg200 p10 det skmeans top1 0.6293 F1 0.6269 (1.9 s)
+2026-12-09 17:26:48    vicreg200 p10 seed 777 gcn 0.8867 tritrain 0.8576
+2026-12-09 17:26:48  DONE g_gate_vicreg200_p10

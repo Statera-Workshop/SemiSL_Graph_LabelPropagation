@@ -1,0 +1,3 @@
+2026-12-09 17:26:50  start g_gate_pair_p10: backbone pair, ratio p10, seed 777, methods ['knn', 'lp', 'ls', 'gcn', 'tritrain', 'gmm', 'skmeans']
+2026-12-09 17:28:51    pair p10 seed 777 cotrain top1 0.8752 (+7200)
+2026-12-09 17:28:51  DONE g_gate_pair_p10

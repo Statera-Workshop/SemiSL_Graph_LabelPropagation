@@ -1,0 +1,149 @@
+2026-12-09 18:21:32  start g_sweep: backbones ['random', 'simclr200', 'vicreg200', 'barlow200', 'supervised', 'pair'], ratios p01,p05,p10, seeds [777, 778, 779], methods ['knn', 'lp', 'ls', 'gcn', 'tritrain', 'gmm', 'skmeans']
+2026-12-09 18:21:35    random p01 det knn top1 0.2094 F1 0.1865 (0.2 s)
+2026-12-09 18:21:46    random p01 det lp top1 0.1043 F1 0.0553 (11.6 s)
+2026-12-09 18:21:49    random p01 det ls top1 0.3114 F1 0.2978 (2.4 s)
+2026-12-09 18:21:50    random p01 det gmm top1 0.2860 F1 0.2948 (1.7 s)
+2026-12-09 18:21:52    random p01 det skmeans top1 0.1959 F1 0.2069 (1.8 s)
+2026-12-09 18:22:31    random p01 seed 777 gcn 0.3409 tritrain 0.2036
+2026-12-09 18:22:59    random p01 seed 778 gcn 0.3541 tritrain 0.2030
+2026-12-09 18:23:27    random p01 seed 779 gcn 0.3539 tritrain 0.2082
+2026-12-09 18:23:27  random p01 done in 1.9 min
+2026-12-09 18:23:27    random p05 det knn top1 0.3881 F1 0.3748 (0.3 s)
+2026-12-09 18:23:38    random p05 det lp top1 0.3448 F1 0.3319 (10.2 s)
+2026-12-09 18:23:43    random p05 det ls top1 0.4235 F1 0.4168 (5.1 s)
+2026-12-09 18:23:46    random p05 det gmm top1 0.3251 F1 0.3369 (3.6 s)
+2026-12-09 18:23:48    random p05 det skmeans top1 0.2408 F1 0.2494 (1.9 s)
+2026-12-09 18:24:24    random p05 seed 777 gcn 0.4629 tritrain 0.3387
+2026-12-09 18:24:52    random p05 seed 778 gcn 0.4699 tritrain 0.3366
+2026-12-09 18:25:21    random p05 seed 779 gcn 0.4548 tritrain 0.3371
+2026-12-09 18:25:21  random p05 done in 1.9 min
+2026-12-09 18:25:22    random p10 det knn top1 0.4538 F1 0.4482 (0.3 s)
+2026-12-09 18:25:30    random p10 det lp top1 0.4534 F1 0.4409 (8.3 s)
+2026-12-09 18:25:35    random p10 det ls top1 0.4805 F1 0.4762 (5.6 s)
+2026-12-09 18:25:40    random p10 det gmm top1 0.3511 F1 0.3614 (4.4 s)
+2026-12-09 18:25:42    random p10 det skmeans top1 0.2372 F1 0.2463 (1.7 s)
+2026-12-09 18:26:26    random p10 seed 777 gcn 0.4822 tritrain 0.3963
+2026-12-09 18:27:04    random p10 seed 778 gcn 0.4890 tritrain 0.3968
+2026-12-09 18:27:42    random p10 seed 779 gcn 0.4795 tritrain 0.3960
+2026-12-09 18:27:42  random p10 done in 2.3 min
+2026-12-09 18:27:42    simclr200 p01 det knn top1 0.5704 F1 0.5440 (0.2 s)
+2026-12-09 18:27:57    simclr200 p01 det lp top1 0.7331 F1 0.7040 (15.0 s)
+2026-12-09 18:28:03    simclr200 p01 det ls top1 0.7085 F1 0.7068 (5.6 s)
+2026-12-09 18:28:07    simclr200 p01 det gmm top1 0.6265 F1 0.6275 (4.5 s)
+2026-12-09 18:28:09    simclr200 p01 det skmeans top1 0.5667 F1 0.5677 (1.8 s)
+2026-12-09 18:28:44    simclr200 p01 seed 777 gcn 0.7459 tritrain 0.6747
+2026-12-09 18:29:11    simclr200 p01 seed 778 gcn 0.7500 tritrain 0.6753
+2026-12-09 18:29:38    simclr200 p01 seed 779 gcn 0.7431 tritrain 0.6750
+2026-12-09 18:29:38  simclr200 p01 done in 1.9 min
+2026-12-09 18:29:39    simclr200 p05 det knn top1 0.7655 F1 0.7560 (0.2 s)
+2026-12-09 18:29:54    simclr200 p05 det lp top1 0.8056 F1 0.7954 (15.2 s)
+2026-12-09 18:30:00    simclr200 p05 det ls top1 0.7989 F1 0.7970 (5.6 s)
+2026-12-09 18:30:04    simclr200 p05 det gmm top1 0.6644 F1 0.6678 (4.4 s)
+2026-12-09 18:30:06    simclr200 p05 det skmeans top1 0.5886 F1 0.5890 (1.8 s)
+2026-12-09 18:30:48    simclr200 p05 seed 777 gcn 0.8458 tritrain 0.8294
+2026-12-09 18:31:20    simclr200 p05 seed 778 gcn 0.8400 tritrain 0.8261
+2026-12-09 18:31:54    simclr200 p05 seed 779 gcn 0.8492 tritrain 0.8271
+2026-12-09 18:31:54  simclr200 p05 done in 2.3 min
+2026-12-09 18:31:55    simclr200 p10 det knn top1 0.8097 F1 0.8038 (0.3 s)
+2026-12-09 18:32:04    simclr200 p10 det lp top1 0.8377 F1 0.8330 (9.7 s)
+2026-12-09 18:32:10    simclr200 p10 det ls top1 0.8262 F1 0.8239 (5.6 s)
+2026-12-09 18:32:14    simclr200 p10 det gmm top1 0.6674 F1 0.6694 (4.1 s)
+2026-12-09 18:32:16    simclr200 p10 det skmeans top1 0.5956 F1 0.5968 (1.8 s)
+2026-12-09 18:33:25    simclr200 p10 seed 777 gcn 0.8522 tritrain 0.8361
+2026-12-09 18:34:33    simclr200 p10 seed 778 gcn 0.8555 tritrain 0.8370
+2026-12-09 18:35:38    simclr200 p10 seed 779 gcn 0.8537 tritrain 0.8368
+2026-12-09 18:35:38  simclr200 p10 done in 3.7 min
+2026-12-09 18:35:39    vicreg200 p01 det knn top1 0.6046 F1 0.5783 (0.2 s)
+2026-12-09 18:35:55    vicreg200 p01 det lp top1 0.7603 F1 0.7416 (16.0 s)
+2026-12-09 18:36:01    vicreg200 p01 det ls top1 0.7440 F1 0.7399 (5.9 s)
+2026-12-09 18:36:06    vicreg200 p01 det gmm top1 0.7017 F1 0.7006 (4.9 s)
+2026-12-09 18:36:08    vicreg200 p01 det skmeans top1 0.6364 F1 0.6390 (1.9 s)
+2026-12-09 18:36:41    vicreg200 p01 seed 777 gcn 0.7877 tritrain 0.7155
+2026-12-09 18:37:11    vicreg200 p01 seed 778 gcn 0.8000 tritrain 0.7179
+2026-12-09 18:37:38    vicreg200 p01 seed 779 gcn 0.7941 tritrain 0.7201
+2026-12-09 18:37:38  vicreg200 p01 done in 2.0 min
+2026-12-09 18:37:39    vicreg200 p05 det knn top1 0.8073 F1 0.8004 (0.3 s)
+2026-12-09 18:37:54    vicreg200 p05 det lp top1 0.8477 F1 0.8424 (15.1 s)
+2026-12-09 18:38:00    vicreg200 p05 det ls top1 0.8288 F1 0.8264 (5.7 s)
+2026-12-09 18:38:03    vicreg200 p05 det gmm top1 0.7068 F1 0.7054 (3.6 s)
+2026-12-09 18:38:05    vicreg200 p05 det skmeans top1 0.6325 F1 0.6299 (1.9 s)
+2026-12-09 18:38:42    vicreg200 p05 seed 777 gcn 0.8752 tritrain 0.8449
+2026-12-09 18:39:12    vicreg200 p05 seed 778 gcn 0.8745 tritrain 0.8428
+2026-12-09 18:39:43    vicreg200 p05 seed 779 gcn 0.8727 tritrain 0.8416
+2026-12-09 18:39:43  vicreg200 p05 done in 2.1 min
+2026-12-09 18:39:44    vicreg200 p10 det knn top1 0.8495 F1 0.8448 (0.3 s)
+2026-12-09 18:39:53    vicreg200 p10 det lp top1 0.8683 F1 0.8645 (9.7 s)
+2026-12-09 18:39:59    vicreg200 p10 det ls top1 0.8549 F1 0.8525 (5.6 s)
+2026-12-09 18:40:02    vicreg200 p10 det gmm top1 0.7177 F1 0.7155 (3.3 s)
+2026-12-09 18:40:04    vicreg200 p10 det skmeans top1 0.6293 F1 0.6269 (1.9 s)
+2026-12-09 18:41:26    vicreg200 p10 seed 777 gcn 0.8867 tritrain 0.8576
+2026-12-09 18:42:20    vicreg200 p10 seed 778 gcn 0.8851 tritrain 0.8573
+2026-12-09 18:43:18    vicreg200 p10 seed 779 gcn 0.8870 tritrain 0.8574
+2026-12-09 18:43:18  vicreg200 p10 done in 3.6 min
+2026-12-09 18:43:18    barlow200 p01 det knn top1 0.5977 F1 0.5695 (0.2 s)
+2026-12-09 18:43:33    barlow200 p01 det lp top1 0.7868 F1 0.7668 (15.0 s)
+2026-12-09 18:43:39    barlow200 p01 det ls top1 0.7449 F1 0.7410 (5.6 s)
+2026-12-09 18:43:43    barlow200 p01 det gmm top1 0.6882 F1 0.6879 (3.5 s)
+2026-12-09 18:43:44    barlow200 p01 det skmeans top1 0.6250 F1 0.6227 (1.7 s)
+2026-12-09 18:44:18    barlow200 p01 seed 777 gcn 0.7768 tritrain 0.7100
+2026-12-09 18:44:46    barlow200 p01 seed 778 gcn 0.7824 tritrain 0.7188
+2026-12-09 18:45:14    barlow200 p01 seed 779 gcn 0.7783 tritrain 0.7094
+2026-12-09 18:45:14  barlow200 p01 done in 1.9 min
+2026-12-09 18:45:15    barlow200 p05 det knn top1 0.7965 F1 0.7884 (0.2 s)
+2026-12-09 18:45:30    barlow200 p05 det lp top1 0.8416 F1 0.8370 (15.0 s)
+2026-12-09 18:45:36    barlow200 p05 det ls top1 0.8295 F1 0.8275 (5.6 s)
+2026-12-09 18:45:40    barlow200 p05 det gmm top1 0.7017 F1 0.7003 (4.4 s)
+2026-12-09 18:45:42    barlow200 p05 det skmeans top1 0.6299 F1 0.6247 (1.7 s)
+2026-12-09 18:46:17    barlow200 p05 seed 777 gcn 0.8637 tritrain 0.8421
+2026-12-09 18:46:45    barlow200 p05 seed 778 gcn 0.8662 tritrain 0.8403
+2026-12-09 18:47:17    barlow200 p05 seed 779 gcn 0.8657 tritrain 0.8418
+2026-12-09 18:47:17  barlow200 p05 done in 2.0 min
+2026-12-09 18:47:17    barlow200 p10 det knn top1 0.8316 F1 0.8255 (0.3 s)
+2026-12-09 18:47:27    barlow200 p10 det lp top1 0.8654 F1 0.8615 (10.0 s)
+2026-12-09 18:47:33    barlow200 p10 det ls top1 0.8537 F1 0.8516 (5.6 s)
+2026-12-09 18:47:37    barlow200 p10 det gmm top1 0.7161 F1 0.7128 (4.0 s)
+2026-12-09 18:47:39    barlow200 p10 det skmeans top1 0.6359 F1 0.6335 (2.1 s)
+2026-12-09 18:48:49    barlow200 p10 seed 777 gcn 0.8748 tritrain 0.8552
+2026-12-09 18:49:45    barlow200 p10 seed 778 gcn 0.8742 tritrain 0.8557
+2026-12-09 18:50:52    barlow200 p10 seed 779 gcn 0.8740 tritrain 0.8559
+2026-12-09 18:50:52  barlow200 p10 done in 3.6 min
+2026-12-09 18:50:52    supervised p01 det knn top1 0.8507 F1 0.8316 (0.2 s)
+2026-12-09 18:51:08    supervised p01 det lp top1 0.9036 F1 0.8935 (15.3 s)
+2026-12-09 18:51:13    supervised p01 det ls top1 0.9051 F1 0.9043 (5.6 s)
+2026-12-09 18:51:16    supervised p01 det gmm top1 0.9264 F1 0.9244 (3.2 s)
+2026-12-09 18:51:18    supervised p01 det skmeans top1 0.9092 F1 0.9030 (1.7 s)
+2026-12-09 18:51:53    supervised p01 seed 777 gcn 0.9269 tritrain 0.9082
+2026-12-09 18:52:21    supervised p01 seed 778 gcn 0.9276 tritrain 0.9054
+2026-12-09 18:52:49    supervised p01 seed 779 gcn 0.9280 tritrain 0.9112
+2026-12-09 18:52:49  supervised p01 done in 2.0 min
+2026-12-09 18:52:50    supervised p05 det knn top1 0.9288 F1 0.9268 (0.2 s)
+2026-12-09 18:53:05    supervised p05 det lp top1 0.9258 F1 0.9231 (15.2 s)
+2026-12-09 18:53:11    supervised p05 det ls top1 0.9231 F1 0.9219 (5.6 s)
+2026-12-09 18:53:14    supervised p05 det gmm top1 0.9264 F1 0.9245 (3.2 s)
+2026-12-09 18:53:15    supervised p05 det skmeans top1 0.9100 F1 0.9058 (1.7 s)
+2026-12-09 18:53:51    supervised p05 seed 777 gcn 0.9321 tritrain 0.9252
+2026-12-09 18:54:21    supervised p05 seed 778 gcn 0.9319 tritrain 0.9258
+2026-12-09 18:54:49    supervised p05 seed 779 gcn 0.9328 tritrain 0.9257
+2026-12-09 18:54:49  supervised p05 done in 2.0 min
+2026-12-09 18:54:50    supervised p10 det knn top1 0.9301 F1 0.9284 (0.3 s)
+2026-12-09 18:54:57    supervised p10 det lp top1 0.9313 F1 0.9297 (7.6 s)
+2026-12-09 18:55:03    supervised p10 det ls top1 0.9275 F1 0.9263 (5.6 s)
+2026-12-09 18:55:06    supervised p10 det gmm top1 0.9275 F1 0.9258 (3.4 s)
+2026-12-09 18:55:08    supervised p10 det skmeans top1 0.9101 F1 0.9060 (2.2 s)
+2026-12-09 18:55:51    supervised p10 seed 777 gcn 0.9327 tritrain 0.9275
+2026-12-09 18:56:27    supervised p10 seed 778 gcn 0.9327 tritrain 0.9298
+2026-12-09 18:57:00    supervised p10 seed 779 gcn 0.9324 tritrain 0.9276
+2026-12-09 18:57:00  supervised p10 done in 2.2 min
+2026-12-09 18:57:20    pair p01 seed 777 cotrain top1 0.7559 (+7200)
+2026-12-09 18:57:39    pair p01 seed 778 cotrain top1 0.7547 (+7200)
+2026-12-09 18:57:57    pair p01 seed 779 cotrain top1 0.7598 (+7200)
+2026-12-09 18:57:57  pair p01 done in 0.9 min
+2026-12-09 18:58:45    pair p05 seed 777 cotrain top1 0.8533 (+7200)
+2026-12-09 18:59:37    pair p05 seed 778 cotrain top1 0.8531 (+7200)
+2026-12-09 19:00:18    pair p05 seed 779 cotrain top1 0.8522 (+7200)
+2026-12-09 19:00:18  pair p05 done in 2.4 min
+2026-12-09 19:01:51    pair p10 seed 777 cotrain top1 0.8752 (+7200)
+2026-12-09 19:03:19    pair p10 seed 778 cotrain top1 0.8760 (+7200)
+2026-12-09 19:04:57    pair p10 seed 779 cotrain top1 0.8760 (+7200)
+2026-12-09 19:04:57  pair p10 done in 4.6 min
+2026-12-09 19:04:57  DONE g_sweep

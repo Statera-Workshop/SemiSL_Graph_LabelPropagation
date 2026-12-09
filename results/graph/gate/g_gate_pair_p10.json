@@ -1,0 +1,16 @@
+{
+ "tag": "g_gate_pair_p10",
+ "backbone": "pair",
+ "ratio": "p10",
+ "seed": 777,
+ "results": {
+  "777": {
+   "cotrain": {
+    "top1": 0.8752052545155994,
+    "macro_f1": 0.8740956795918485,
+    "added": 7200,
+    "sec": 117.5
+   }
+  }
+ }
+}
